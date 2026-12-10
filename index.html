@@ -172,39 +172,7 @@ article.card:hover,.tool:hover,.sub:hover{transform:none;box-shadow:0 0 0 2px va
 .qa b,.tool b{display:none}.qa a,.tool{padding:16px 10px}
 .hero h1{font-weight:700}.mainnav a,.ph h2,.num,.ticker b{font-weight:700}
 @media(max-width:600px){.hero{flex-direction:row;text-align:start;padding:16px;gap:14px}.hz{width:84px;height:84px}.hz img{width:80px;height:80px}.hero h1{font-size:24px}.bp{font-size:14px}.hero button{width:100%}}
-/* واجهة مبسطة */
-header{position:static;padding:10px 0;border-bottom:3px solid var(--g)}.row .btn.ghost{background:none;border:1px solid var(--s);color:var(--s);text-decoration:none;padding:6px 14px;box-shadow:none}
-.hero2{display:flex;gap:18px;align-items:center;background:var(--s);color:#fff;padding:22px;margin-top:16px;border-radius:14px;border-inline-start:6px solid var(--g)}
-.hero2 img{width:86px;height:86px;border-radius:12px;background:#fff;padding:6px;flex:none}.hero2 small{color:var(--a);font-weight:600}.hero2 h1{font-size:28px;margin:4px 0}.hero2 span{color:#cfd3d9}
-.note{background:#fff8e6;border-inline-start:4px solid var(--g);padding:10px 14px;border-radius:10px;margin:14px 0 0;color:#5c4400}.pvs{margin-top:14px;font-size:14px}
-main.w>h2.st{margin:26px 0 12px;font-size:22px;background:none;color:var(--k);padding:0;border:0}
-.subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
-.sbtn{display:flex;justify-content:space-between;align-items:center;text-align:start;background:#fff;color:var(--k);font:700 18px Noto Naskh Arabic;padding:18px 20px;border-radius:14px;box-shadow:0 1px 4px #0002;text-decoration:none;border:0}
-.sbtn i{font-style:normal;color:var(--g);font-size:26px}.sbtn:hover{background:var(--g);color:var(--on,#141619);filter:none;transform:none}.sbtn:hover i{color:inherit}
-.back{background:none;box-shadow:none;color:var(--k);padding:6px 0;margin-top:18px;font-size:16px}
-.lecs{display:grid;gap:14px}.lec{background:#fff;border-radius:14px;padding:16px;box-shadow:0 1px 4px #0002;display:flex;flex-direction:column;gap:10px}.lec h3{font-size:19px;margin:0}.lec p{margin:0;color:#555}
-.chk{align-self:flex-start;background:var(--s);color:#fff}.ok{align-self:flex-start;background:#e6f4ea;color:#1a7f37}.empty{color:#667}
-footer{margin-top:40px;padding:16px 0;font-size:14px}footer a{color:var(--a)}
-@media(max-width:600px){.hero2{padding:16px}.hero2 img{width:64px;height:64px}.hero2 h1{font-size:22px}.subs{grid-template-columns:1fr}}
-/* هوية رسمية مضغوطة */
-body{background:#F3F4F6}
-header{background:#fff;border-bottom:1px solid #d9dce1;box-shadow:0 3px 0 var(--g)}header button{padding:5px 14px;font-size:14px}
-.hero2{position:relative;overflow:hidden;border-radius:4px;background:var(--k);padding:20px 24px;border-inline-start:0;border-bottom:4px solid var(--g)}
-.hero2::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,#ffffff09 0 2px,transparent 2px 14px);pointer-events:none}.hero2>*{position:relative}
-.hero2 img{width:78px;height:78px;border-radius:4px;border:2px solid var(--g)}.hero2 small{font-size:14px;color:var(--a);letter-spacing:0}.hero2 h1{font-size:26px}
-.hero2 span{display:inline-block;margin-top:2px;padding:1px 10px;border:1px solid #ffffff44;border-radius:3px;font-size:14px}
-.note{border-radius:3px}
-main.w>h2.st{display:flex;align-items:center;gap:10px;font-size:19px;margin:26px 0 12px}
-main.w>h2.st::before{content:"";width:9px;height:9px;background:var(--g);transform:rotate(45deg);flex:none}
-main.w>h2.st::after{content:"";flex:1;height:1px;background:#cfd3da}
-.subs{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-.sbtn{min-height:46px;padding:0 14px;gap:10px;font-size:16px;font-weight:600;border-radius:4px;box-shadow:none;border:1px solid #d9dce1;border-inline-start:4px solid var(--g);justify-content:flex-start}
-.sbtn span{flex:1;text-align:start}.sbtn .ix{font:600 12px IBM Plex Sans Arabic;color:#8a909b;min-width:20px}.sbtn i{font-size:20px}
-.sbtn:hover{background:var(--s);color:#fff;border-color:var(--s);border-inline-start-color:var(--g)}.sbtn:hover .ix,.sbtn:hover i{color:var(--a)}
-.lec{border-radius:4px;box-shadow:none;border:1px solid #d9dce1;border-top:3px solid var(--g)}.lec h3{font-size:18px}
-.lec button,.lec .btn{padding:5px 14px;font-size:14px;border-radius:3px}
-footer{border-top:3px solid var(--g)}
-@media(max-width:600px){.subs{grid-template-columns:repeat(2,1fr)}.sbtn{font-size:15px;padding:6px 10px}.hero2 img{width:60px;height:60px}}
+.empty{color:#667;margin:0}
 </style></head><body><div id="app"></div><script>
 // ضع بيانات مشروعك هنا (Project Settings > API)
 const SUPABASE_URL='https://qtqppshhjnrmvvpcuget.supabase.co', SUPABASE_ANON_KEY='sb_publishable_YAB2NLVWab217EGT4JKAOQ_710bs5sT';
@@ -249,22 +217,39 @@ async function save(f,b){const t=b.textContent;b.disabled=true;b.textContent='ج
 const brand=`<img src="${LOGO}" alt="شعار الجامعة التكنولوجية"><div><b>الجامعة التكنولوجية</b><br><small>بوابة قسم نظم المعلومات التعليمية</small></div>`;
 const eff=(s,l)=>{const o={...s},L=l?((s.levels||{})[l]||{}):{};for(const k in L)if(L[k])o[k]=L[k];return o};
 const sec=(n,t,sub,body,id)=>`<section class="panel"${id?` id="${id}"`:''}><div class="ph"><span class="num">${n}</span><div><h2>${t}</h2><small>${sub}</small></div></div><div class="pb">${body}</div></section>`;
+const lk=(u,t)=>u?`<a href="${url(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+const FAQ=[['كيف أحفظ ملف المحاضرة على جهازي؟','اضغط زر «⬇ حفظ» بجانب الملف داخل بطاقة المحاضرة. وإن لم يبدأ التحميل سيُفتح الملف في تبويب جديد فاحفظه من هناك.'],['لماذا لا تظهر لي بعض المواد؟','تظهر لك مواد مستواك الدراسي فقط. إن غابت مادة تخصك فتواصل مع الدعم الفني.'],['نسيت كلمة المرور، ماذا أفعل؟','تُعاد كلمة المرور من إدارة القسم. تواصل مع الدعم الفني عبر واتساب وسيصلك حساب جديد.'],['كيف يُحسب تقدمي في المادة؟','اضغط «أكملتها» بعد إنهاء كل محاضرة، وتظهر نسبة إنجازك في أعلى كل بطاقة.']];
 function render(){const u=D.user,s0=D.settings||{},admin=u.role==='admin'&&location.hash==='#admin',l=lvlOf(),s=eff(s0,l),sp=supN(s0);applyTheme(admin?null:theme(l,s0));
-app.innerHTML=`<div class="fx"><img src="${LOGO}" alt=""></div><header><div class="w row">${brand}<div class="end"><b>${h(u.full_name)}</b><br><small>${h(u.semester||u.username)}</small></div>${u.role==='admin'?`<a class="btn ghost" href="${admin?'#home':'#admin'}">${admin?'الصفحة الرئيسية':'لوحة التحكم'}</a>`:''}<button class="d" id="out">خروج</button></div></header><main class="w" id="m"></main><footer><div class="w row"><span>الدعم الفني (واتساب): <a href="${wa(sp)}" target="_blank" rel="noopener" dir="ltr">${h(sp)}</a></span><span class="end">© الجامعة التكنولوجية - قسم نظم المعلومات</span></div></footer>`;
+app.innerHTML=`<div class="fx"><img src="${LOGO}" alt=""></div><div class="topbar"><div class="w row"><span>الدعم الفني (واتساب): <a href="${wa(sp)}" target="_blank" rel="noopener" dir="ltr">${h(sp)}</a></span><span class="end">${lk(s.lib,'المراجع')}${lk(s.bank,'الامتحانات السابقة')}<a href="#faq">الأسئلة الشائعة</a></span></div></div>
+<header><div class="w row">${brand}<input id="q" placeholder="ابحث عن محاضرة أو ملف" value="${h(q)}"><div class="end"><b>${h(u.full_name)}</b><br><small>${h(u.username)} ${h(u.semester)}</small></div><button class="d" id="out">خروج</button></div><nav class="mainnav"><div class="w"><a href="#home">الرئيسية</a><a href="#courses">المقررات الدراسية</a><a href="${s.schedule?url(s.schedule):'#tools'}">الجدول الأكاديمي</a><a href="${s.exams?url(s.exams):'#tools'}">الاختبارات والتكليفات</a><a href="#news">آخر المحاضرات</a><a href="#tools">الأدوات</a><a href="#faq">الأسئلة الشائعة</a>${u.role==='admin'?'<a href="#admin">لوحة التحكم</a>':''}</div></nav></header><main class="w" id="m"></main>
+<footer><div class="w fcols"><div>${brand}<p>بوابة قسم نظم المعلومات التعليمية: محاضراتك وملازمك وجدولك في مكان واحد.</p></div><div><h4>روابط مهمة</h4>${lk(s.schedule,'الجدول الأكاديمي')}${lk(s.exams,'الاختبارات والتكليفات')}${lk(s.lib,'الملازم والمراجع')}${lk(s.bank,'بنك الامتحانات')}${lk(s.labs,'المعامل الافتراضية')}</div><div><h4>عن البوابة</h4><a href="#courses">المقررات الدراسية</a><a href="#news">آخر المحاضرات</a><a href="#tools">الأدوات الأكاديمية</a><a href="#faq">الأسئلة الشائعة</a></div><div><h4>تواصل معنا</h4><a href="${wa(sp)}" target="_blank" rel="noopener" dir="ltr" style="text-align:start">واتساب: ${h(sp)}</a><small>سياسة البوابة: الحساب شخصي ولا تجوز مشاركته.</small></div></div><div class="w fbar">© الجامعة التكنولوجية - قسم نظم المعلومات. جميع الحقوق محفوظة.</div></footer>`;
 $('#out').onclick=async()=>{await rpc('app_action',{p_token:token,p_action:'logout'});sessionStorage.clear();token=null;location.hash='';applyTheme(null);login()};
-admin?(panel(s0),usersBox()):home(s)}
-function home(s){const adm=D.user.role==='admin',l=lvlOf(),V=vis(),nm=(D.user.full_name||'').split(' ').slice(0,2).join(' '),sel=V.subjects.find(x=>x.id===filter),
-links=[['exams','الامتحانات والتكليفات'],['bank','الامتحانات السابقة'],['schedule','الجدول الأكاديمي']].filter(([k])=>s[k]);
-$('#m').innerHTML=`${adm?`<div class="pvs">معاينة مستوى: <select id="pv"><option value="">كل المستويات</option>${levels().map(n=>`<option ${n===lvl?'selected':''}>${h(n)}</option>`).join('')}</select></div>`:''}
-<section class="hero2"><img src="${LOGO}" alt="شعار الجامعة التكنولوجية"><div><small>الجامعة التكنولوجية · قسم نظم المعلومات</small><h1>مرحباً ${h(nm)}</h1>${l?`<span>${h(l)}</span>`:''}</div></section>
-${s.alert?`<p class="note">${h(s.alert)}</p>`:''}
-${sel?`<button class="back" id="back">› المواد</button><h2 class="st">${h(sel.title)}</h2><div class="lecs" id="lecs"></div>`:`<h2 class="st">المواد الدراسية</h2>${V.subjects.length?`<div class="subs">${V.subjects.map((x,n)=>`<button class="sbtn" data-s="${x.id}"><b class="ix">${String(n+1).padStart(2,'0')}</b><span>${h(x.title)}</span><i>‹</i></button>`).join('')}</div>`:'<p class="empty">لم تُضف المواد بعد.</p>'}${links.length?`<h2 class="st">الامتحانات</h2><div class="subs">${links.map(([k,t])=>`<a class="sbtn" target="_blank" rel="noopener" href="${url(s[k])}"><b class="ix">◆</b><span>${t}</span><i>‹</i></a>`).join('')}</div>`:''}`}`;
+$('#q').oninput=e=>{q=e.target.value;if(!admin)cards()};admin?(panel(s0),usersBox()):home(s)}
+function home(s){const adm=D.user.role==='admin',l=lvlOf(),t=theme(l,D.settings||{}),V=vis(),nm=(D.user.full_name||'').split(' ')[0],sp=supN(D.settings),done=V.lessons.filter(x=>D.done.includes(x.id)).length,pc=V.lessons.length?Math.round(100*done/V.lessons.length):0,
+tools=[['lib','الملازم والمراجع PDF','📚'],['bank','بنك الامتحانات السابقة','🗂️'],['labs','المعامل الافتراضية','🖥️'],['contact','التواصل مع القسم','💬']],
+news=[...V.lessons].reverse().slice(0,6);
+$('#m').innerHTML=`${adm?`<div class="card pv">معاينة واجهة مستوى: <select id="pv"><option value="">كل المستويات</option>${levels().map(n=>`<option ${n===lvl?'selected':''}>${h(n)}</option>`).join('')}</select></div>`:''}
+<section class="hero" id="home"><div class="hz"><div class="rays"></div><img src="${LOGO}" alt="شعار الجامعة التكنولوجية"></div><div class="ht"><span class="chip">${h(l||(adm?'كل المستويات':'بوابة الطالب'))}</span><small class="wl">أهلاً بك في</small><h1>مرحباً ${h(nm)}</h1><b class="bp">بوابة قسم نظم المعلومات · الجامعة التكنولوجية</b><p>${h(s.notice)}</p><button id="last">متابعة آخر محاضرة</button></div></section>
+<div class="qa"><a href="${s.schedule?url(s.schedule):'#tools'}"><b>🗓️</b>الجدول الأكاديمي</a><a href="${s.exams?url(s.exams):'#tools'}"><b>📝</b>الاختبارات والتكليفات</a><a href="${wa(sp)}" target="_blank" rel="noopener"><b>💬</b>الدعم الفني</a><a href="#tools"><b>🔗</b>روابط مهمة</a></div>
+<div class="ticker"><b>آخر الأخبار</b><span>${h(s.alert||'لا توجد تنبيهات حالياً')}</span></div>
+${sec(1,'تصنيفات المواد','اضغط على مادة لعرض محاضراتها فقط',V.subjects.length?`<div class="grid six">${V.subjects.map(x=>`<button class="card sub ${filter===x.id?'on':''}" data-s="${x.id}">${h(x.icon_name)}<br>${h(x.title)}</button>`).join('')}</div>`:'<p>لم يُضف المشرف مواد لهذا المستوى بعد.</p>')}
+${sec(2,'المقررات والمحاضرات','افتح الملف أو احفظه على جهازك','<div class="grid" id="cards"></div>','courses')}
+<div class="stats"><div><b data-n="${V.subjects.length}">0</b>مادة دراسية</div><div><b data-n="${V.lessons.length}">0</b>محاضرة</div><div><b data-n="${done}">0</b>محاضرة مكتملة</div><div><b data-n="${pc}" data-u="%">0</b>نسبة إنجازك</div></div>
+${sec(3,'آخر المحاضرات المضافة','أحدث ما نُشر في مستواك',news.length?`<div class="grid">${news.map(x=>{const sj=V.subjects.find(a=>a.id===x.subject_id)||{};return`<article class="card"><small class="tag">${h(sj.icon_name)} ${h(sj.title)} · ${x.created_at?new Date(x.created_at).toLocaleDateString('ar'):''}</small><h3>${h(x.title)}</h3><p>${h((x.description||'').slice(0,90))}</p><button data-n2="${x.id}">اقرأ المزيد</button></article>`}).join('')}</div>`:'<p>لا توجد محاضرات مضافة بعد.</p>','news')}
+${sec(4,'الأدوات الأكاديمية','مصادر القسم الداعمة لدراستك',`<div class="grid">${tools.map(([k,n,i])=>{const u=k==='contact'&&!s[k]?wa(sp):s[k];return u?`<a class="card tool" target="_blank" rel="noopener" href="${url(u)}"><b>${i}</b> ${n}</a>`:`<div class="card tool off"><b>${i}</b> ${n}<small>لم يُضف الرابط بعد</small></div>`}).join('')}</div>`,'tools')}
+${sec(5,'الأسئلة الشائعة','إجابات سريعة لأكثر ما يُسأل عنه',`<div class="faq">${FAQ.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>`,'faq')}
+<div class="support"><span class="wi">${WAI}</span><div><b>الدعم الفني</b><p dir="ltr" style="text-align:start">${h(sp)}</p></div><a class="btn" target="_blank" rel="noopener" href="${wa(sp)}">تواصل عبر واتساب</a></div>`;
 if(adm)$('#pv').onchange=e=>{lvl=e.target.value;filter='';render()};
-document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{filter=b.dataset.s;home(s);scrollTo(0,0)});
-const bk=$('#back');if(bk)bk.onclick=()=>{filter='';home(s);scrollTo(0,0)};lecs()}
-function lecs(){const box=$('#lecs');if(!box)return;const list=vis().lessons.filter(x=>x.subject_id===filter);
-box.innerHTML=list.map(x=>{const F=files(x),dn=D.done.includes(x.id);return`<article class="lec"><h3>${h(x.title)}</h3>${x.description||x.duration?`<p>${h(x.description)} ${h(x.duration)}</p>`:''}${F.map((f,i)=>`<div class="fl"><span>${fi(f.u)} ${h(f.n)}</span><a class="btn" href="${h(f.u)}" target="_blank" rel="noopener">فتح</a><button class="d" data-sv="${x.id}:${i}">حفظ</button></div>`).join('')}<button class="${dn?'ok':'chk'}" data-d="${x.id}" ${dn?'disabled':''}>${dn?'✓ تمت':'تمت المشاهدة'}</button></article>`}).join('')||'<p class="empty">لا توجد محاضرات في هذه المادة بعد.</p>';
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{filter=filter===b.dataset.s?'':b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('on',x.dataset.s===filter));cards();if(filter)$('#courses').scrollIntoView({behavior:'smooth'})});
+document.querySelectorAll('[data-n2]').forEach(b=>b.onclick=()=>open_(D.lessons.find(a=>a.id===b.dataset.n2)));
+document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;let i=0;const tm=setInterval(()=>{i=Math.min(n,i+Math.ceil(n/30));el.textContent=i+(el.dataset.u||'');if(i>=n)clearInterval(tm)},30)});
+$('#last').onclick=()=>{let id;try{id=localStorage.getItem('last'+D.user.id)}catch{}const x=V.lessons.find(a=>a.id===id)||V.lessons.find(a=>!D.done.includes(a.id));x?open_(x):alert('لا توجد محاضرات لمتابعتها الآن')};cards()}
+function open_(x){try{localStorage.setItem('last'+D.user.id,x.id)}catch{}const F=files(x);F.length?window.open(F[0].u,'_blank','noopener'):alert('لم يُضف ملف لهذه المحاضرة بعد')}
+function cards(){const box=$('#cards');if(!box)return;if(!filter&&!q){box.innerHTML='<p class="empty">اضغط على اسم مادة من «تصنيفات المواد» لتظهر محاضراتها.</p>';return}const V=vis(),list=V.lessons.filter(x=>(!filter||x.subject_id===filter)&&(x.title+(x.description||'')).includes(q));
+box.innerHTML=list.map(x=>{const sj=V.subjects.find(a=>a.id===x.subject_id)||{},all=V.lessons.filter(a=>a.subject_id===x.subject_id),p=Math.round(100*all.filter(a=>D.done.includes(a.id)).length/all.length),F=files(x);
+return`<article class="card"><small class="tag">${h(sj.icon_name)} ${h(sj.title)}</small><h3>${h(x.title)}</h3><p>${h(x.description)}<br><small>${h(x.duration)}</small></p>${F.map((f,i)=>`<div class="fl"><span>${fi(f.u)} ${h(f.n)}</span><a class="btn" href="${h(f.u)}" target="_blank" rel="noopener" data-op="${x.id}">فتح</a><button class="d" data-sv="${x.id}:${i}">⬇ حفظ</button></div>`).join('')||'<small>لم يُضف ملف بعد</small>'}<progress max="100" value="${p}"></progress><small>أنجزت ${p}% من المادة</small><div class="row">${D.done.includes(x.id)?'✅ مكتملة':`<button data-d="${x.id}">أكملتها</button>`}</div></article>`}).join('')||'<p>لا توجد محاضرات هنا بعد.</p>';
 box.querySelectorAll('[data-sv]').forEach(b=>b.onclick=()=>{const[id,i]=b.dataset.sv.split(':');save(files(D.lessons.find(a=>a.id===id))[+i],b)});
+box.querySelectorAll('[data-op]').forEach(a=>a.onclick=()=>{try{localStorage.setItem('last'+D.user.id,a.dataset.op)}catch{}});
 box.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>act('done',{id:b.dataset.d}))}
 const inp=(n,t,req='required')=>`<input name="${n}" placeholder="${t}" ${req}>`;
 const pass=()=>'Is-'+Array.from(crypto.getRandomValues(new Uint32Array(2)),n=>n.toString(36)).join('').slice(0,9);
